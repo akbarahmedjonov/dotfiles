@@ -1,0 +1,4 @@
+inherits = "gruvbox_dark_hard"
+
+[palette]
+bg0 = "#111111"

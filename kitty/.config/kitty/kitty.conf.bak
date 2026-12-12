@@ -1,0 +1,9 @@
+font_family JetBrainsMono Nerd Font
+window_padding_width 9
+font_size 14
+background_opacity 0.9
+cursor_trail 1
+cursor_trail_threshold 0
+cursor_trail_decay 0.01 0.05
+
+include themes/noctalia.conf

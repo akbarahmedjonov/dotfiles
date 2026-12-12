@@ -1,0 +1,16 @@
+theme = "rose_pine"
+
+[editor]
+default-yank-register = "+"
+line-number = "relative"
+cursorline = true
+completion-trigger-len = 1
+true-color = true
+color-modes = true
+bufferline = "multiple"
+mouse = true
+
+[editor.cursor-shape]
+normal = "block"
+insert = "bar"
+select = "underline"
