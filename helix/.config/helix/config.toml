@@ -9,6 +9,7 @@ true-color = true
 color-modes = true
 bufferline = "multiple"
 mouse = true
+file-picker.hidden = false
 
 [editor.cursor-shape]
 normal = "block"
