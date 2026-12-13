@@ -64,8 +64,14 @@ scale = 1
 # Blur uses a smaller radius than the built-in default.
 # https://docs.noctalia.dev/umbriel/appearance/
 #
+[appearance.shadow]
+enabled = true
+softness = 15
+offset_x = 0
+offset_y = 0
+
 [appearance.blur]
-radius = 3
+enabled=false
 
 # Applications using ext_background_effect_v1 ask for blur on their own surface.
 # Set to false to ignore their requests by default; window rules can override it.
@@ -77,7 +83,7 @@ mode = "off" # Follow client decoration preferences.
 # Use "negotiated" to hide bars on Wayland windows that do not negotiate decorations.
 # Use "forced" to always show bars, or "off" to hide them. Window rules can override this.
 height = 35
-font = "Inter 14"
+font = "BlexMono Nerd Font 14"
 # title_align = "left" # "left", "center" (on the whole bar, clear of the buttons), or "right".
 # button_position = "right" # or "left"
 buttons = ["minimize", "maximize", "close"] # From the title outward; leave one out to hide it.
@@ -371,8 +377,6 @@ default_extent_fraction = 0.5
 # Blur windows over the cached wallpaper blur. Set blur_optimized = false to
 # include overlapping windows behind them, at a GPU cost on every frame that
 # moves anything behind them.
-[[window_rule]]
-blur = true
 
 # Ignore client blur requests for one application and its popups.
 # [[window_rule]]
