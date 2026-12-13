@@ -71,7 +71,7 @@ offset_x = 0
 offset_y = 0
 
 [appearance.blur]
-enabled = true
+enabled = false
 client_requests = true
 optimized = true
 passes = 2
@@ -326,7 +326,7 @@ disable_while_typing = false
 [layout]
 mode = "dwindle" # "scrolling", "dwindle", "master", or "stacking".
 extent_presets = [0.333, 0.5, 0.667]
-gap=9
+gap=6
 
 # What a tiled or stacking window's own maximize button does: "column" uses
 # normal layout maximize; "edges" fills the usable area without struts, gaps,
@@ -512,7 +512,7 @@ default_pinned = true
 # shadow = false
 
 [appearance]
-corner_radius=9
+corner_radius=0
 
 # ==============================================================================
 # Layer rules
