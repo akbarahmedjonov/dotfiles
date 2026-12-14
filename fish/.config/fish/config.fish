@@ -3,8 +3,8 @@ if status is-interactive
     zoxide init fish | source
     fzf --fish | source
 
-    export EDITOR="helix"
-    export VISUAL="helix"
+    export EDITOR="kate -b"
+    export VISUAL="kate -b"
 
     fish_add_path "$HOME/.local/bin/"
 
