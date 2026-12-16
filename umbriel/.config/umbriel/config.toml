@@ -1,5 +1,7 @@
 [environment]
 QT_QPA_PLATFORMTHEME = "gtk3"
+XCURSOR_THEME = "Bibata-Modern-Ice"
+XCURSOR_SIZE = "24"
 
 [include]
 files = []
@@ -39,7 +41,7 @@ disable_while_typing = false
 "Mod+Print" = "spawn noctalia msg screenshot-annotate"
 "Mod+Shift+K" = { action="spawn noctalia msg panel-toggle h-jangra/keyviz:overlay", repeat = false }
 
-"Mod+Return" = { action = "spawn kitty", repeat = false }
+"Mod+Return" = { action = "spawn foot", repeat = false }
 "Mod+Space" = "spawn noctalia msg panel-toggle launcher"
 "Mod+Q" = { action = "window-close", repeat = false }
 "Mod+Escape" = "session-quit"
@@ -117,7 +119,7 @@ disable_while_typing = false
 "Mod+Tab" = "scratchpad-focus-next"
 
 [layout]
-mode = "scrolling"
+mode = "dwindle"
 extent_presets = [0.333, 0.5, 0.667]
 gap=6
 
