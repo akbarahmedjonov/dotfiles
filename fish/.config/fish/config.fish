@@ -3,8 +3,8 @@ if status is-interactive
     zoxide init fish | source
     fzf --fish | source
 
-    export EDITOR="kate -b"
-    export VISUAL="kate -b"
+    export EDITOR="helix"
+    export VISUAL="helix"
 
     fish_add_path "$HOME/.local/bin/"
 
@@ -16,8 +16,4 @@ if status is-interactive
     alias rm='trash -v'
 
     alias hx='helix'
-
 end
-
-# Added by Antigravity CLI installer
-set -gx PATH "/home/user/.local/bin" $PATH

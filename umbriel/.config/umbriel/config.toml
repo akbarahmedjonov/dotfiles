@@ -12,6 +12,9 @@ files = ["noctalia.toml"]
 [general]
 autostart = ["noctalia"]
 
+[output.HDMI-A-1]
+scale = 2
+
 [output.eDP-1]
 mode = "1920x1200@60"
 position = [0, 0]
@@ -119,9 +122,9 @@ disable_while_typing = false
 "Mod+Tab" = "scratchpad-focus-next"
 
 [layout]
-mode = "dwindle"
+mode = "scrolling"
 extent_presets = [0.333, 0.5, 0.667]
-gap=6
+gap=9
 
 [layout.stacking]
 
@@ -163,7 +166,7 @@ match.app_id = "^org.telegram.desktop$"
 block_capture = true
 
 [appearance]
-corner_radius=0
+corner_radius=6
 
 [[layer_rule]]
 match.namespace = "^noctalia-(bar-[^\"]+|notification|dock|panel|attached-panel|osd|desktop-widget-[^\"]*)$"
