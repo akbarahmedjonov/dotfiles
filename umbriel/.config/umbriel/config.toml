@@ -44,7 +44,7 @@ disable_while_typing = false
 "Mod+Print" = "spawn noctalia msg screenshot-annotate"
 "Mod+Shift+K" = { action="spawn noctalia msg panel-toggle h-jangra/keyviz:overlay", repeat = false }
 
-"Mod+Return" = { action = "spawn foot", repeat = false }
+"Mod+Return" = { action = "spawn kitty", repeat = false }
 "Mod+Space" = "spawn noctalia msg panel-toggle launcher"
 "Mod+Q" = { action = "window-close", repeat = false }
 "Mod+Escape" = "session-quit"
